@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+#board {
+    display: grid;
+    grid-template-columns: repeat(10, 50px);
+    grid-template-rows: repeat(10, 50px);
+    gap: 2px;
+    margin: 20px auto;
+    width: 510px;
+    border: 2px solid #333;
+}
+.cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #333;
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+}
+.cell.snake {
+    background-color: red;
+    color: white;
+}
+.cell.ladder {
+    background-color: green;
+    color: white;
+}
+#controls {
+    margin-top: 20px;
+}
+.player {
+    background-color: yellow;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+#dice-container {
+    margin: 20px auto;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+#dice {
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
